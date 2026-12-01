@@ -10,7 +10,7 @@ If you are on Windows, you can simply download and run the portable .exe from re
 \
 You'll likely get the "Windows protected your PC" message. This can be bypassed by clicking "more info" and "Run anyway" (if you trust me). If Windows Defender really doesn't like it and tries to quarantine or delete it, please report it [here](https://github.com/Professor-Raptor/twelve-coins/issues/2) so I can try to submit to have that fixed.  
 \
-Alternatively, if you have Python you can just download and run the script (twelve_coins.py) instead. Should work on Linux.  
+Alternatively, if you have Python you can just download and run the script (twelve_coins.py) instead. It uses no non-core libraries. Should mostly work on Linux.  
 
 ## Usage
 There are practically no explanations or tips for the UI in game, so I'll provide them here: 
